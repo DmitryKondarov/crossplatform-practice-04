@@ -64,3 +64,20 @@ async function register() {
   };
 }
 register().catch(() => { byId('version').textContent = 'Офлайн-режим недоступен'; });
+
+async function initWasm() {
+  const response = await fetch('./function.wasm');
+  if (!response.ok) throw new Error('Модуль недоступен');
+  const bytes = await response.arrayBuffer();
+  const {instance} = await WebAssembly.instantiate(bytes);
+  const number = byId('number');
+  const result = byId('result');
+  number.oninput = () => { result.value = '—'; };
+  byId('square').onsubmit = event => {
+    event.preventDefault();
+    const x = number.valueAsNumber;
+    result.value = x + '² = ' + instance.exports.square(x);
+  };
+  byId('calc').disabled = false;
+}
+initWasm().catch(() => { byId('result').value = 'Модуль недоступен'; });

@@ -1,6 +1,6 @@
-const CACHE_NAME = 'pwa-note-v2';
+const CACHE_NAME = 'pwa-note-v3';
 const ASSETS = ['./index.html', './style.css', './app.js',
-  './manifest.json', './icon.png', './icon-512.png'];
+  './manifest.json', './icon.png', './icon-512.png', './function.wasm'];
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

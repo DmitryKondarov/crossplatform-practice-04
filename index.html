@@ -23,7 +23,12 @@
       <textarea id="note" rows="7" placeholder="Что важно запомнить?" spellcheck="true"></textarea>
       <div class="line detail"><span>Только на этом устройстве</span><span id="count"></span></div>
     </section>
-    <!-- calculator -->
+    <form id="square">
+      <label for="number">Число</label>
+      <input id="number" type="number" min="-46340" max="46340" step="1" value="7" required>
+      <button id="calc" disabled>Вычислить квадрат (Wasm)</button>
+      <output id="result" for="number" aria-label="Результат">—</output>
+    </form>
     <footer><span id="version" role="status">Подготовка к работе без сети…</span><button id="check" type="button" disabled>Проверить обновления</button></footer>
     <div role="status" id="message"></div>
   </main>
