@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Заметка — личный блокнот",
+  "short_name": "Заметка",
+  "description": "Блокнот с автосохранением и вычислением квадрата без сети.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ed",
+  "theme_color": "#163e38",
+  "icons": [
+    { "src": "icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

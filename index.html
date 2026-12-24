@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163e38">
+  <meta name="description" content="Пишите и сохраняйте заметку на своём устройстве. Текст доступен даже без интернета.">
+  <title>Заметка — личный блокнот</title>
+  <link rel="icon" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icon.png" alt="" width="44" height="44">
+      <h1>Заметка</h1>
+      <span id="network" role="status"></span>
+    </header>
+    <section class="sheet" aria-label="Блокнот">
+      <div class="line"><label for="note">Текст заметки</label><span id="sync" role="status"></span></div>
+      <textarea id="note" rows="7" placeholder="Что важно запомнить?" spellcheck="true"></textarea>
+      <div class="line detail"><span>Только на этом устройстве</span><span id="count"></span></div>
+    </section>
+    <!-- calculator -->
+    <footer><span id="version" role="status">Подготовка к работе без сети…</span><button id="check" type="button" disabled>Проверить обновления</button></footer>
+    <div role="status" id="message"></div>
+  </main>
+</body>
+</html>

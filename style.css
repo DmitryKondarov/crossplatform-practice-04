@@ -1,0 +1,39 @@
+* {box-sizing:border-box}
+:root {font:16px/1.5 "Segoe UI",Arial,sans-serif; color:#163e38; background:#f5f4ed}
+body {margin:0}
+main {max-width:820px; margin:auto; padding:clamp(20px,5vh,52px) 24px}
+header,.line,footer,form {display:flex; align-items:center; gap:14px}
+h1 {font-size:clamp(28px,5vw,36px); letter-spacing:-1.3px; margin:0}
+header {margin-bottom:24px}
+#network {margin-left:auto; background:#deebdf; color:#215636; padding:6px 13px; border-radius:24px; font-size:14px; font-weight:600}
+#network::before {content:""; display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:8px; background:currentColor}
+#network.off {background:#fee4cc; color:#823710}
+.sheet {background:#fffefa; border:1px solid #d5dad0; border-top:5px solid #d36a3c; border-radius:15px; padding:20px 28px 15px; box-shadow:0 6px 16px #163e3809}
+.line,footer {justify-content:space-between}
+.line label {font-size:18px; font-weight:650}
+.detail,footer,#message,#sync {font-size:14px;color:#4e625d}
+textarea,input,button {font:inherit;color:inherit}
+textarea {display:block;width:100%; min-height:160px; resize:vertical; border:0; border-radius:0; padding:0; margin:18px 0; font:19px/32px Georgia,serif; color:#1e3530; background:repeating-linear-gradient(transparent 0 31px,#dde4df 31px 32px)}
+textarea::placeholder {color:#68746f}
+form {background:#dfece7; padding:19px 24px; border-radius:15px; margin:18px 0 6px; flex-wrap:wrap}
+form label {font-weight:600}
+input {background:white; border:1px solid #768f88; padding:9px; width:98px; border-radius:9px}
+button {border:none;cursor:pointer;background:#163e38;color:white;border-radius:9px;padding:11px 17px;font-weight:600}
+button:hover {background:#295e56}
+:disabled {opacity:.72;cursor:default}
+:focus-visible {outline:3px solid #ae4214; outline-offset:3px}
+output {margin-left:auto; font-size:24px; font-weight:700; font-variant-numeric:tabular-nums}
+footer {margin-top:12px; flex-wrap:wrap; gap:5px}
+footer button {background:none;color:#235a53;padding:10px 0;text-decoration:underline;text-underline-offset:4px}
+footer button:hover {background:none;color:#903817}
+@media(max-width:600px){
+ main {padding:20px 14px}
+ header {gap:10px;margin-bottom:16px}
+ .sheet,form {padding:16px}
+ .line {gap:5px;flex-wrap:wrap}
+ .line label {font-size:16px}
+ .detail,#sync {font-size:13px}
+ form button {order:4; width:100%}
+ output {font-size:20px}
+ textarea {height:192px}
+}
